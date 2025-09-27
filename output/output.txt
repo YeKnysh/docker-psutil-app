@@ -1,0 +1,53 @@
+=== System Info (psutil) ===
+Time (UTC): 2025-09-27T11:46:50.554623Z
+OS: Linux 6.6.87.2-microsoft-standard-WSL2
+Python: 3.11.13
+
+CPU cores: physical=4 logical=8
+CPU freq current (MHz): 1896.0059999999999
+
+Memory total: 19860.21 MB
+Memory used:  661.83 MB
+Memory usage: 4.6%
+
+Disks:
+  - /dev/sde -> /etc/resolv.conf (ext4)
+  - /dev/sde -> /etc/hostname (ext4)
+  - /dev/sde -> /etc/hosts (ext4)
+
+--- JSON dump below ---
+{
+  "timestamp": "2025-09-27T11:46:50.554623Z",
+  "platform": {
+    "system": "Linux",
+    "release": "6.6.87.2-microsoft-standard-WSL2",
+    "python_version": "3.11.13"
+  },
+  "cpu": {
+    "physical_cores": 4,
+    "logical_cores": 8,
+    "freq_current_mhz": 1896.0059999999999
+  },
+  "memory": {
+    "total_mb": 19860.21,
+    "used_mb": 661.83,
+    "percent": 4.6
+  },
+  "disk": [
+    {
+      "device": "/dev/sde",
+      "mountpoint": "/etc/resolv.conf",
+      "fstype": "ext4"
+    },
+    {
+      "device": "/dev/sde",
+      "mountpoint": "/etc/hostname",
+      "fstype": "ext4"
+    },
+    {
+      "device": "/dev/sde",
+      "mountpoint": "/etc/hosts",
+      "fstype": "ext4"
+    }
+  ]
+}
